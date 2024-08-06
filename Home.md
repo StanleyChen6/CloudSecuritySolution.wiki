@@ -17,16 +17,16 @@ We will use a combination of the above components of PKI to create a Cloud Envir
 
 
 ### 2. Relevant Services
-**AWS Certificate Manager (ACM)**
+**i. AWS Certificate Manager (ACM)**
 ACM is a service we can use to manage and deploy public and private SSL/TLS certificates for our AWS services. Here, we can use public certificates that are provided by ACM
 
-**AWS Key Management Service (KMS)**
+**ii. AWS Key Management Service (KMS)**
 KMS can be used to create/control the public/private keys used to secure/encrypt data. AWS KMS supports Asymmetric key encryption, including RSA and ECC. These keys can be created in our AWS account
 
-**AWS CloudTrail**
+**iii. AWS CloudTrail**
 AWS KMS can be integrated with Cloudtrail in order to keep track/log usage of our encrypted keys. This can ensure every interaction with our keys are recorded (useful for auditing/regulating key usage).
 
-**AWS Private Certificate Authority (PCA)**
+**iv. AWS Private Certificate Authority (PCA)**
 PCA can be used to create/manage our own Private Certificates Authority hierarchies. Can be used to create Digital Certificates to send to ACM
 
 The services above can (mostly) be integrated with each other. Using some/all of the above services to create a framework for our PKI should ensure a fairly robust cloud security solution.
