@@ -52,10 +52,10 @@ Organization Parameters
 ## System Deployment Plan
 Using a task list or other descriptive methods, develop a plan of how you will deploy your systems that could include but not limited to:
 
-Creation or use of AMI Templates
-Strategy for dealing with AWS SSH Keys (if needed)
-Networking configuration (if needed)
-Security Group configuration (if needed)
+Creation or use of AMI Templates\
+Strategy for dealing with AWS SSH Keys (if needed)\
+Networking configuration (if needed)\
+Security Group configuration (if needed)\
 
 ***
 ## Milestone 3
