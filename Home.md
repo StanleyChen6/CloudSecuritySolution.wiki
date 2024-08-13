@@ -40,6 +40,7 @@ The services above can (mostly) be integrated with each other. Using some/all of
 ***
 
 ## Milestone 2
+### 1. Cloud Environment
 Purpose: Allow employees to login into server via Certificate-Based Authentication using AWS services for our PKI. We wish to authenticate and isolate access by department\
 Organization Parameters using 
 - 5 Departments
@@ -49,7 +50,7 @@ Organization Parameters using
 [Link to Diagram](https://drive.google.com/file/d/18pXthr5pj5FqBYYh_NOa_NVQpQpbksGm/view?usp=sharing)\
 ![Milestone 2_ System Design drawio (1)](https://github.com/user-attachments/assets/b41ccaae-29bb-434d-8bf7-45963283e8b9)
 
-## System Deployment Plan
+### 2. System Deployment Plan
 Using a task list or other descriptive methods, develop a plan of how you will deploy your systems that could include but not limited to:
 
 Creation or use of AMI Templates\
