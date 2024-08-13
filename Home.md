@@ -40,7 +40,7 @@ The services above can (mostly) be integrated with each other. Using some/all of
 ***
 
 ## Milestone 2
-### 1. Cloud Environment
+### 1. Cloud Environment Diagram
 Purpose: Allow employees to login into server via Certificate-Based Authentication using AWS services for our PKI. We wish to authenticate and isolate access by department\
 Organization Parameters using 
 - 5 Departments
@@ -51,12 +51,19 @@ Organization Parameters using
 ![Milestone 2_ System Design drawio (1)](https://github.com/user-attachments/assets/b41ccaae-29bb-434d-8bf7-45963283e8b9)
 
 ### 2. System Deployment Plan
-Using a task list or other descriptive methods, develop a plan of how you will deploy your systems that could include but not limited to:
+i. Set up an AWS VPC for all of our servers/instances and connect VPC to an AWS Private Certificate Authority.  Only Administrators with access to central AWS servers should be able to access this service.
+CA Hierarchy: Administrators have access to root CA while department heads will be issuing CA
 
-Creation or use of AMI Templates\
-Strategy for dealing with AWS SSH Keys (if needed)\
-Networking configuration (if needed)\
-Security Group configuration (if needed)
+ii. Set up AWS Key Management Service to keep track/create asymmetrically encrypted key pairs.
+
+iii. Integrate AWS CloudTrail to keep track of API calls/track user activity for AWS PCA. This can make sure all actions are logged and can be audited.
+
+iv. Use AWS S3 Cloud Storage to securely store certificates for backup as well as to store CloudTrail logs.
+
+v. Create EC2 Instance servers for the Login page and the respective department pages that it redirects to. Security group inbound rules only allow for TCP port 80 access to the Company’s IP/Subnet mask. Administrators (with keys on encrypted USB drives) can ssh into these instances to install Apache, create PHP scripts, write HTML, etc to configure website UI and backend. (Maybe use MySQL scripts to customize webpage to the signed-in user)
+
+vi. Employees of each department will receive their own Digital certificate issued by their department heads (Issuing CA). They will have a private/public key pair to create digital signatures that — when used in conjunction with the certificate — can help servers authenticate their identity.
+
 
 ***
 ## Milestone 3
