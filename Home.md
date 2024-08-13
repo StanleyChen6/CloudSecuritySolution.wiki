@@ -42,7 +42,8 @@ The services above can (mostly) be integrated with each other. Using some/all of
 ## Milestone 2
 Organization Parameters
 - 4 Departments
-- 50 Employees\
+- 50 Employees
+
 Purpose: Allow employees to login into server securely while isolating department access
 [Link to Diagram](https://drive.google.com/file/d/18pXthr5pj5FqBYYh_NOa_NVQpQpbksGm/view?usp=sharing)
 
