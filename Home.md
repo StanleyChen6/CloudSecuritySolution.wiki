@@ -49,6 +49,13 @@ Organization Parameters
 [Link to Diagram](https://drive.google.com/file/d/18pXthr5pj5FqBYYh_NOa_NVQpQpbksGm/view?usp=sharing)\
 ![Milestone 2_ System Design drawio (1)](https://github.com/user-attachments/assets/b41ccaae-29bb-434d-8bf7-45963283e8b9)
 
+## System Deployment Plan
+Using a task list or other descriptive methods, develop a plan of how you will deploy your systems that could include but not limited to:
+
+Creation or use of AMI Templates
+Strategy for dealing with AWS SSH Keys (if needed)
+Networking configuration (if needed)
+Security Group configuration (if needed)
 
 ***
 ## Milestone 3
