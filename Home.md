@@ -40,8 +40,12 @@ The services above can (mostly) be integrated with each other. Using some/all of
 ***
 
 ## Milestone 2
+Organization Parameters
+- 4 Departments
+- 50 Employees
 
-![Milestone 2_ System Design drawio](https://github.com/user-attachments/assets/e0760a99-abf0-417a-b71c-3133e4f8b20d)
+[Link to Diagram](https://drive.google.com/file/d/18pXthr5pj5FqBYYh_NOa_NVQpQpbksGm/view?usp=sharing)
+
 
 ***
 ## Milestone 3
