@@ -2,7 +2,8 @@
 
 1. https://www.keyfactor.com/education-center/what-is-pki/
 2. https://aws.amazon.com/certificate-manager/
-3. https://docs.aws.amazon.com/kms/latest/developerguide/overview.html
-4. https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html
-5. https://docs.aws.amazon.com/privateca/latest/userguide/PcaWelcome.html
-6. https://deepanmurugan.medium.com/managing-your-pki-using-aws-certificate-manager-ea55b88a540a
+3. https://docs.aws.amazon.com/acm/latest/userguide/gs-acm-request-public.html
+4. https://docs.aws.amazon.com/kms/latest/developerguide/overview.html
+5. https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html
+6. https://docs.aws.amazon.com/privateca/latest/userguide/PcaWelcome.html
+7. https://deepanmurugan.medium.com/managing-your-pki-using-aws-certificate-manager-ea55b88a540a
