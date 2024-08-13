@@ -40,9 +40,9 @@ The services above can (mostly) be integrated with each other. Using some/all of
 ***
 
 ## Milestone 2
-Purpose: Allow employees to login into server securely while isolating department access\
-Organization Parameters
-- 4 Departments
+Purpose: Allow employees to login into server via Certificate-Based Authentication using AWS services for our PKI. We wish to authenticate and isolate access by department\
+Organization Parameters using 
+- 5 Departments
 - 50 Employees
 
 
