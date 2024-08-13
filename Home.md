@@ -55,7 +55,7 @@ Using a task list or other descriptive methods, develop a plan of how you will d
 Creation or use of AMI Templates\
 Strategy for dealing with AWS SSH Keys (if needed)\
 Networking configuration (if needed)\
-Security Group configuration (if needed)\
+Security Group configuration (if needed)
 
 ***
 ## Milestone 3
