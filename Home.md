@@ -46,7 +46,8 @@ Organization Parameters
 - 50 Employees
 
 
-[Link to Diagram](https://drive.google.com/file/d/18pXthr5pj5FqBYYh_NOa_NVQpQpbksGm/view?usp=sharing)
+[Link to Diagram](https://drive.google.com/file/d/18pXthr5pj5FqBYYh_NOa_NVQpQpbksGm/view?usp=sharing)\
+![Milestone 2_ System Design drawio (1)](https://github.com/user-attachments/assets/b41ccaae-29bb-434d-8bf7-45963283e8b9)
 
 
 ***
