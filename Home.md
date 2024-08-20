@@ -68,6 +68,12 @@ vii. Employees of each department will receive their own Digital certificate iss
 
 ***
 ## Milestone 3
+Setting up Root (Administration) CA
+![image5](https://github.com/user-attachments/assets/9042dca3-4c8d-4a4c-b77a-5cd66e6cde02)
+One example of Department CA and getting it signed by Root CA
+![image2](https://github.com/user-attachments/assets/ad1c2d6f-1780-408a-8121-c647cd3ff07e)
+![image1](https://github.com/user-attachments/assets/5ac4e0d3-e941-4560-8c1f-fe29cdec35ca)
+
 ***
 ## Milestone 4
 ***
