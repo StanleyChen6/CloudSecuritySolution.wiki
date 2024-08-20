@@ -68,11 +68,41 @@ vii. Employees of each department will receive their own Digital certificate iss
 
 ***
 ## Milestone 3
-Setting up Root (Administration) CA
+
+### 1. Deploy a functional Cloud environment for your example organization
+
+First, we created a VPC to hold all of our AWS services/instances.
+<img width="1014" alt="vpc_Creation" src="https://github.com/user-attachments/assets/961e3f1e-4d23-4d60-8a8e-460fbd9c6bd6">
+
+We added subnets and changed the route table and internet gateway to allow for public internet access.
+<img width="1090" alt="changing routes" src="https://github.com/user-attachments/assets/cf250ec7-704a-4cdf-bbe4-b3cec5a128b5">
+
+Next, we set up our Certificate Authorities. It seems that ACM and Amazon Private Certificate Manager are not included as part of our AWS accounds, so we will be using OpenSSL for certificates.
+
+Here, we first set up our Root (Administration) CA
 ![image5](https://github.com/user-attachments/assets/9042dca3-4c8d-4a4c-b77a-5cd66e6cde02)
-One example of Department CA and getting it signed by Root CA
+
+Below is an example of our intermediate CA's getting created and authenticated by Root CA
 ![image2](https://github.com/user-attachments/assets/ad1c2d6f-1780-408a-8121-c647cd3ff07e)
 ![image1](https://github.com/user-attachments/assets/5ac4e0d3-e941-4560-8c1f-fe29cdec35ca)
+
+We stored the public keys (the .pem files) into a Amazon S3 bucket under the file name truststore.pem:
+![s3truststore](https://github.com/user-attachments/assets/c09e369a-2ec1-4876-9a22-d852754bfea9)
+
+Employees will be able to create their own certificates that will be signed by the CA's via OpenSSL.
+
+To create our Webpage, we created a Redhat instance within our new VPC, setting the security group to allow for SSH and HTTP traffic.
+<img width="1045" alt="instanceforlogin" src="https://github.com/user-attachments/assets/bb68ccda-9ac6-4f46-a2f6-247f612c2db3">
+
+After SSHing into this Redhat instance, we installed apache, and set up the framework of our website login UI + PHP mTLS authentication code. This includes a dropdown to select the department you are in and a place to input your employee certificate.
+<img width="956" alt="simplefrontpage" src="https://github.com/user-attachments/assets/fd7356f9-8647-4763-88b5-3ad7d3b87ea1">
+
+We would also have set up AWS Cloudtrail to further bolster our security solution; however, our AWS account does not have access to the service.
+
+### 2. Test the Functionality of your Test Environment
+Unfortunately we could not share VPC access to multiple "admins" due to AWS account restrictions. However we did test to make sure that our VPC access settings worked. As seen in the screenshots above, we were able to create a EC2 Redhat instance from our VPC and SSH into it. Screenshots in the section above also show successful connection to our instance via web browser. 
+
+
 
 ***
 ## Milestone 4
