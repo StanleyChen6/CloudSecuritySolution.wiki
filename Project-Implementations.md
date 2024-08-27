@@ -22,12 +22,20 @@ We will also be setting up a EC2 Redhat instance under our new VPC. This will be
 
 <img width="1176" alt="createIntCA" src="https://github.com/user-attachments/assets/3d607e5d-f6af-4dcf-bbf1-05453bd655be">
 
-3. We will create a server certificate for our EC2 RedHat instance, signing it with an Intermediate CA for company servers.
+3. We will be storing each of these Root/IntermediateCA's into a AWS S3 bucket for safe storage and deleting them from the computers we generated them from. S3 buckets will be linked to our VPC. 
+
+4. We will create a server certificate for our EC2 RedHat instance, signing it with an Intermediate CA for company servers.
 IN PROGRESS
 
-4. Employees of the company will create a CSR (certificate signing request) using their own private key that will be sent to their respective department heads. In return the department head will "sign" the .csr and provide them with their validated Client Certificate.
+5. Employees of the company will create a CSR (certificate signing request) using their own private key that will be sent to their respective department heads. In return the department head will "sign" the .csr and provide them with their validated Client Certificate.
 
 <img width="838" alt="clientcert" src="https://github.com/user-attachments/assets/6cb1189d-829d-49e9-85f0-1bb271b50406">
 
 > There are two main forms of key encryption: Symmetric and Asymmetric Encryption. For our project, we will openSSL RSA encryption which is an asymmetric encryption method.
+
+# Server Setup + Solution Implementation
+1. SSH into our EC2 RedHat instance. To set up, we will be installing/updating Apache, openSSL, mySQL/MariaDB, PHP, and AWS CLI.
+
+
+
 
