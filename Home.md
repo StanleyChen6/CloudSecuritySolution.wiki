@@ -15,7 +15,7 @@ ensures that Confidentiality, Integrity, Authenticity, and Accountability is mai
 
 &nbsp; PKI issues and manages digital certificates for authenticity and accountability between parties. These certificates are created by a Certificate Authority (CA) who is a trusted entity charged with verifying the identity of potential certificate recipients. CA also ensures the certificates are tamper-resistant, are traceable, includes expiration date, and adheres to other security protocols.
 
-We will use a combination of the above components of PKI to create a Cloud Environment/Solution to help secure data in transit.
+We plan to use a combination of the above components of PKI to create a Cloud Environment/Solution to help secure data in transit.
 
 
 ### 2. Relevant Services
