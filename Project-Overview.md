@@ -16,4 +16,4 @@ However, due to restrictions on our AWS Learner Lab account we will be making th
 1. Instead of AWS Private Certificate Authority and AWS KMS, will will be using OpenSSL to generate our certificate authority hierarchy as well as all necessary private/public keys.
 2. AWS CloudTrail will not be used in our solution as we do not have access, but note that incorporating Cloudtrail would make this PKI solution more robust. 
 
-Specific details regarding environment setup and detailed implementation will be under the [Project Implementations Wiki Page](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Implementations)
+Specific details regarding environment setup and detailed implementation will be under the [Project Implementations Wiki Page](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Setup-and-Implementation)
