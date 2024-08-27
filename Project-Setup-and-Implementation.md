@@ -1,3 +1,5 @@
+> Analysis/Further Details on index.html and authenticate.php code can be found under Solution Functionality wiki page
+
 # Cloud Environment Setup
 1. First we will create a virtual private cloud (VPC) to contain instances/server our Project requires. This allows us to reduce exposure to potential attacks and unauthorized access through the custom configurations of network traffic rules/security groups. Creating our own VPC also allows us to limit access to servers within our VPC to specific IP addresses (i.e. We could limit access only to a company VPN). This provides lot of room for customization while also ensuring a secure location for our servers/instances.
 
@@ -33,9 +35,22 @@ IN PROGRESS
 
 > There are two main forms of key encryption: Symmetric and Asymmetric Encryption. For our project, we will openSSL RSA encryption which is an asymmetric encryption method.
 
-# Server Setup + Solution Implementation
+# Server Setup
 1. SSH into our EC2 RedHat instance. To set up, we will be installing/updating Apache, openSSL, mySQL/MariaDB, PHP, and AWS CLI.
 
+<img width="567" alt="AWS CLI" src="https://github.com/user-attachments/assets/7ed7bd12-2cd7-4960-987f-ca0d1a9d659e">
+
+<img width="593" alt="mySQL" src="https://github.com/user-attachments/assets/5ec8e51a-914f-48ad-99b4-15f70e0d6206">
+
+2. Use AWS CLI to import our Certificate Authority .pem files into our browser.
+
+3. Create databases using MySQL for each department. These will be the "protected" information stored in our browser. Make sure to create a local user account with "Read-only" permissions, this will be used by PHP script to access these databases. 
+
+4. cd into /var/www/html directory and create index.html file that has basic UI for user login using certificates. This will include a dropdown to select department of employee and a place for employee to input their client certificate as a file. Code and further comments for index.html will be under the Solution Functionality wiki page
+
+<img width="1155" alt="Screenshot 2024-08-27 at 3 44 30 PM" src="https://github.com/user-attachments/assets/f75a4b7a-99e3-4128-be65-b1ae425c4095">
+
+5. We will also create a authenticate.php file that will validate these client certificates and take authenticated users to their respective database webpage. Code and further comments for authenticate.php will be under the Solution Functionality wiki page
 
 
 
