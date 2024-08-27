@@ -1,4 +1,4 @@
-> Analysis/Further Details on index.html and authenticate.php code can be found under Solution Functionality wiki page
+> Analysis/Further Details on index.html and authenticate.php code can be found under [Project Functionality and Features Wiki Page](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Functionality-and-Features)
 
 # Cloud Environment Setup
 1. First we will create a virtual private cloud (VPC) to contain instances/server our Project requires. This allows us to reduce exposure to potential attacks and unauthorized access through the custom configurations of network traffic rules/security groups. Creating our own VPC also allows us to limit access to servers within our VPC to specific IP addresses (i.e. We could limit access only to a company VPN). This provides lot of room for customization while also ensuring a secure location for our servers/instances.
@@ -46,11 +46,12 @@ IN PROGRESS
 
 3. Create databases using MySQL for each department. These will be the "protected" information stored in our browser. Make sure to create a local user account with "Read-only" permissions, this will be used by PHP script to access these databases. 
 
-4. cd into /var/www/html directory and create index.html file that has basic UI for user login using certificates. This will include a dropdown to select department of employee and a place for employee to input their client certificate as a file. Code and further comments for index.html will be under the Solution Functionality wiki page
+4. cd into /var/www/html directory and create index.html file that has basic UI for user login using certificates. This will include a dropdown to select department of employee and a place for employee to input their client certificate as a file. Code and further comments for index.html will be under the [Project Functionality and Features Wiki Page](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Functionality-and-Features)
+
 
 <img width="1155" alt="Screenshot 2024-08-27 at 3 44 30 PM" src="https://github.com/user-attachments/assets/f75a4b7a-99e3-4128-be65-b1ae425c4095">
 
-5. We will also create a authenticate.php file that will validate these client certificates and take authenticated users to their respective database webpage. Code and further comments for authenticate.php will be under the Solution Functionality wiki page
+5. We will also create a authenticate.php file that will validate these client certificates and take authenticated users to their respective database webpage. Code and further comments for authenticate.php will be under the [Project Functionality and Features Wiki Page](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Functionality-and-Features)
 
 
 
