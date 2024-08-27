@@ -1,4 +1,4 @@
-# Previous Milestones
+# Milestones 1-3
 
 ***
 
@@ -101,12 +101,6 @@ We would also have set up AWS Cloudtrail to further bolster our security solutio
 
 ### 2. Test the Functionality of your Test Environment
 Unfortunately we could not share VPC access to multiple "admins" due to AWS account restrictions. However we did test to make sure that our VPC access settings worked. As seen in the screenshots above, we were able to create a EC2 Redhat instance from our VPC and SSH into it. Screenshots in the section above also show successful connection to our instance via web browser. 
-
-
-
-***
-## Milestone 4
-***
 
 
 
