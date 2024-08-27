@@ -1,4 +1,4 @@
-# COSC 55 Project: Cloud Security Solution Wiki
+# Previous Milestones
 
 ***
 
