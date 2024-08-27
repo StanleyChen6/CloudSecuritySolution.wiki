@@ -1,5 +1,5 @@
 # Cloud Environment Setup
-1. First we will create Virtual private cloud (VPC) to contain instances/server our Project requires. This allows us to reduce exposure to potential attacks and unauthorized access through the custom configurations of network traffic rules/security groups. Creating our own VPC also allows us to limit access to servers within our VPC to specific IP addresses (i.e. We could limit access only to a company VPN). This provides lot of room for customization while also ensuring a secure location for our servers/instances.
+1. First we will create a virtual private cloud (VPC) to contain instances/server our Project requires. This allows us to reduce exposure to potential attacks and unauthorized access through the custom configurations of network traffic rules/security groups. Creating our own VPC also allows us to limit access to servers within our VPC to specific IP addresses (i.e. We could limit access only to a company VPN). This provides lot of room for customization while also ensuring a secure location for our servers/instances.
 
 <img width="1014" alt="vpc_Creation" src="https://github.com/user-attachments/assets/010636f3-8357-4771-a471-bc6e38d68028">
 
@@ -12,13 +12,13 @@ We will also be setting up a EC2 Redhat instance under our new VPC. This will be
 <img width="1045" alt="instanceforlogin" src="https://github.com/user-attachments/assets/d97af7e1-4ea0-4af3-aeed-74c1d5cadbe8">
 
 # Certificate Authority Setup
-> So how do we get all the certificates that we need for authentication? As we do not have access to AWS Private Certificate Authority so we will be using OpenSSL to create our public/private keys as well as our digital certificates
+> So how do we get all the certificates that we need for authentication? As we do not have access to AWS Private Certificate Authority, we will be using OpenSSL to create our public/private keys as well as our digital certificates
 
 1. First we set up a RootCA. This is the "head" of our hierarchy and will be responsible for validating our intermediate CA's. Only the uppermost members of administration (CEO, CFO, etc.) will have access to the RootCA's private key.
 
 <img width="709" alt="RootCA" src="https://github.com/user-attachments/assets/be9ca71e-3f93-4b22-b691-0e5218480f7b">
 
-2. Next we set up Intermediate CA's for each of our department heads (Our solution will have 4 departments). These will be used to create/sign Client Certificates for employees as well as our Server Certificates. We wish to minimize use of the RootCA to reduce the possibility of a security vulnerability. 
+2. Next we set up Intermediate CA's for each of our department heads (Our solution will have 4 departments). These will be used to create/sign Client Certificates for employees as well as our Server Certificates. We minimize use of the Root CA to reduce the possibility of a security vulnerability. 
 
 <img width="1176" alt="createIntCA" src="https://github.com/user-attachments/assets/3d607e5d-f6af-4dcf-bbf1-05453bd655be">
 
