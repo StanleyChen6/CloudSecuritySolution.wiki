@@ -9,7 +9,7 @@ We will use a series of tools to implement our security solution. These include 
 
 Below is a rough diagram of how the security solution will work:
 
-[Link to Diagram](https://drive.google.com/file/d/18pXthr5pj5FqBYYh_NOa_NVQpQpbksGm/view?usp=sharing)\
+[Link to Diagram](https://drive.google.com/file/d/13hz8xOMwjxxNexFQAlW_DCkvq79JVKQl/view?usp=sharing)\
 ![Milestone 2_ System Design drawio (1)](https://github.com/user-attachments/assets/c3125595-69a9-43d8-93f3-3e0ae74a4db5)
 
 However, due to restrictions on our AWS Learner Lab account we will be making the following changes:
