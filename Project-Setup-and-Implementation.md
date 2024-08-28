@@ -27,7 +27,15 @@ We will also be setting up a EC2 Redhat instance under our new VPC. This will be
 3. We will be storing each of these Root/IntermediateCA's into a AWS S3 bucket for safe storage and deleting them from the computers we generated them from. S3 buckets will be linked to our VPC. 
 <img width="1083" alt="Screenshot 2024-08-27 at 8 54 14 PM" src="https://github.com/user-attachments/assets/ef268994-7740-412c-b3fa-7c597fb1c8c4">
 
-4. Similar to our client certificates will create a server certificate for our EC2 RedHat instance, signing it with an Intermediate CA for company servers.
+4. We will create a server certificate for our EC2 RedHat instance, signing it with our RootCA for company servers. We also go into the config files to improve certificate security
+
+<img width="602" alt="Screenshot 2024-08-27 at 10 29 24 PM" src="https://github.com/user-attachments/assets/32b2e761-c6b8-49b4-951a-33f237573182">
+
+Qualys Report shows us that one reason our server's certificate is not trusted is due to our long date of expiration. Those that follow this setup should take note to reduce the time frame CA is valid for:
+
+<img width="1076" alt="Screenshot 2024-08-27 at 10 28 05 PM" src="https://github.com/user-attachments/assets/bf1ccc7e-add2-4de3-ac82-f33882e3bd48">
+
+We could make a app or browser extension for all our employees that would authenticate the server certificate from the client end. Doing this would allow us to make a more robust certificate-authentication system, one similar to mtls.
 
 5. Employees of the company will create a CSR (certificate signing request) using their own private key that will be sent to their respective department heads. In return the department head will "sign" the .csr and provide them with their validated Client Certificate.
 
