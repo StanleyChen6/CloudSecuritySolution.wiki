@@ -5,3 +5,4 @@
 ### 2. [Project Setup and Implementation](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Setup-and-Implementation)
 ### 3. [Project Functionality and Features](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Functionality-and-Features)
 ### 4. [Reflection/Troubleshooting](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Reflection-Troubleshooting)
+### 5. [References](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/References)
