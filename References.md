@@ -9,3 +9,4 @@
 7. https://deepanmurugan.medium.com/managing-your-pki-using-aws-certificate-manager-ea55b88a540a
 8. https://www.php.net/manual/en/ (For PHP documentation including openssl_x509_verify())
 9. https://aws.amazon.com/blogs/compute/introducing-mutual-tls-authentication-for-amazon-api-gateway/ 
+10. https://aws.amazon.com/blogs/security/how-to-monitor-and-visualize-failed-ssh-access-attempts-to-amazon-ec2-linux-instances/
