@@ -46,6 +46,11 @@ IN PROGRESS
 
 3. Create databases using MySQL for each department. These will be the "protected" information stored in our browser. Make sure to create a local user account with "Read-only" permissions, this will be used by PHP script to access these databases. 
 
+<img width="307" alt="databases" src="https://github.com/user-attachments/assets/11ab3d0a-6144-4373-b2d2-7d7686d6e9ba">
+<img width="596" alt="createdatabase" src="https://github.com/user-attachments/assets/5909283c-009b-4b72-a943-730b14946e11">
+<img width="615" alt="Screenshot 2024-08-27 at 8 35 28 PM" src="https://github.com/user-attachments/assets/e1a6c50f-c1fa-4cf8-b4ad-900e7e9efe57">
+
+
 4. cd into /var/www/html directory and create index.html file that has basic UI for user login using certificates. This will include a dropdown to select department of employee and a place for employee to input their client certificate as a file. Code and further comments for index.html will be under the [Project Functionality and Features Wiki Page](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Functionality-and-Features)
 
 
