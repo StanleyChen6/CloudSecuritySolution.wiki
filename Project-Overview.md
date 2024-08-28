@@ -10,6 +10,6 @@ We will use a series of tools to implement our security solution. These include 
 Below is a diagram of how the security solution will work:
 
 [Link to Diagram](https://drive.google.com/file/d/13hz8xOMwjxxNexFQAlW_DCkvq79JVKQl/view?usp=sharing)\
-![Milestone 2_ System Design drawio (1)](https://github.com/user-attachments/assets/c3125595-69a9-43d8-93f3-3e0ae74a4db5)
+![Milestone 2_ System Design drawio (1)](https://github.com/user-attachments/assets/8653ecdc-087f-45ee-bf80-48459a2046fb)
 
 Specific details regarding environment setup and detailed implementation will be under the [Project Implementations Wiki Page](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Setup-and-Implementation)
