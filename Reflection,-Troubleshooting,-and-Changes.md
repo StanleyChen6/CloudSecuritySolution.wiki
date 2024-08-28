@@ -1,5 +1,4 @@
-where we had to make changes, learning experiences, etc...
-Changes to our Cloud Security Environment (Before and After)
+Changes to our Cloud Security Environment (Before and After)\
 <img src="https://github.com/user-attachments/assets/9eafdcbc-4f64-4b81-9701-af4f5bfbdb4f" width="47%" />
 <img src="https://github.com/user-attachments/assets/8653ecdc-087f-45ee-bf80-48459a2046fb" width="47%" />
 
