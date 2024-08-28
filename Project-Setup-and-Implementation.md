@@ -13,7 +13,7 @@ We will also be setting up a EC2 Redhat instance under our new VPC. This will be
 
 <img width="1045" alt="instanceforlogin" src="https://github.com/user-attachments/assets/d97af7e1-4ea0-4af3-aeed-74c1d5cadbe8">
 
-# Certificate Authority Setup
+# CA Hierarchy/Certificates Setup
 > So how do we get all the certificates that we need for authentication? As we do not have access to AWS Private Certificate Authority, we will be using OpenSSL to create our public/private keys as well as our digital certificates
 
 1. First we set up a RootCA. This is the "head" of our hierarchy and will be responsible for validating our intermediate CA's. Only the uppermost members of administration (CEO, CFO, etc.) will have access to the RootCA's private key.
