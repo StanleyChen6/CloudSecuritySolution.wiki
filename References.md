@@ -7,3 +7,5 @@
 5. https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html
 6. https://docs.aws.amazon.com/privateca/latest/userguide/PcaWelcome.html
 7. https://deepanmurugan.medium.com/managing-your-pki-using-aws-certificate-manager-ea55b88a540a
+8. https://www.php.net/manual/en/ (For PHP documentation including openssl_x509_verify())
+9. https://aws.amazon.com/blogs/compute/introducing-mutual-tls-authentication-for-amazon-api-gateway/ 
