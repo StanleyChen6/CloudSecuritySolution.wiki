@@ -25,7 +25,7 @@ Here is an output of how the PHP file would read our inputted file:
 
 ![74641915965__82CBC3CA-6C06-4904-94AC-C3576E2DDE6F](https://github.com/user-attachments/assets/0f9d3e3a-e4a4-41fd-8c31-7ef0c0a9498a)
 
-4. When creating our databases, we realized that granting all privileges to our PHP user might be a security concern. Therefore we went back in and only granted permissions for SELECT. This way, no sql attacks will be able to add/delete from our databases
+4. When creating our databases, we realized that granting all privileges to our PHP user might be a security concern. Therefore we went back in and only granted permissions for SELECT. This way, no sql attacks will be able to add/delete from our databases. In addition, employees of one department will only have permission to view their respective databases, ensuring that no one is able to access unauthorized information.
 
 5. When trying to output the respective department database in our authenticate.php file, we struggled with iterating through the various tables and information within the tables. In the end we ended up converting these pieces of information into an array and iterated through them. Screenshot of initial stage of tables working
 
