@@ -25,9 +25,9 @@ We will also be setting up a EC2 Redhat instance under our new VPC. This will be
 <img width="1176" alt="createIntCA" src="https://github.com/user-attachments/assets/3d607e5d-f6af-4dcf-bbf1-05453bd655be">
 
 3. We will be storing each of these Root/IntermediateCA's into a AWS S3 bucket for safe storage and deleting them from the computers we generated them from. S3 buckets will be linked to our VPC. 
+<img width="1083" alt="Screenshot 2024-08-27 at 8 54 14 PM" src="https://github.com/user-attachments/assets/ef268994-7740-412c-b3fa-7c597fb1c8c4">
 
-4. We will create a server certificate for our EC2 RedHat instance, signing it with an Intermediate CA for company servers.
-IN PROGRESS
+4. Similar to our client certificates will create a server certificate for our EC2 RedHat instance, signing it with an Intermediate CA for company servers.
 
 5. Employees of the company will create a CSR (certificate signing request) using their own private key that will be sent to their respective department heads. In return the department head will "sign" the .csr and provide them with their validated Client Certificate.
 
@@ -42,7 +42,7 @@ IN PROGRESS
 
 <img width="593" alt="mySQL" src="https://github.com/user-attachments/assets/5ec8e51a-914f-48ad-99b4-15f70e0d6206">
 
-2. Use AWS CLI to import our Certificate Authority .pem files into our browser.
+2. Use AWS CLI to import our Certificate Authority .pem files into our server from S3 bucket.
 
 3. Create databases using MySQL for each department. These will be the "protected" information stored in our browser. Make sure to create a local user account with "Read-only" permissions, this will be used by PHP script to access these databases. 
 
