@@ -36,7 +36,7 @@
 </html>
 ~~~~
 
-1. index.html is the default browser page that our RedHat EC2 instance sends users to. For us, this file serves as the "sign-in" page. The html code creates a dropdown that allows users to select which department database they would like to view and a file input portion to that will allow employees to input their client certificates.
+1. index.html is the default browser page that our RedHat EC2 instance sends users to (we use an Apache server). For us, this file serves as the "sign-in" page. The html code creates a dropdown that allows users to select which department database they would like to view and a file input portion to that will allow employees to input their client certificates.
 
 
 # Understanding authenticate.php:
