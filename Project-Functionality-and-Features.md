@@ -195,7 +195,7 @@ else {
 Our .php file has a few error handlers in order to prevent unauthorized access to department databases. These include:
 1. The inputted information must not be empty. This also makes sure that the user cannot just type in ip-address.com/authenticate.php to access .php file.
 2. We limit the possible extension types that a inputted client certificate can have to .key and .pem.
-3. Perhaps most importantly, we validate the user's client certificate with the intermediateCA.pem file of the department they selected in the dropdown menu of index.html. How do we do this? -> through the following code snippet: 
+3. Perhaps most importantly, we validate the user's client certificate with the intermediateCA.pem file of the department they selected in the dropdown menu of index.html. We do this through the following code snippet: 
 
 ~~~~
 $fileTmpPath = $_FILES['clientCert']['tmp_name'];
