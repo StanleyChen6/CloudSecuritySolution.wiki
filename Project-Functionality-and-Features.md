@@ -193,8 +193,8 @@ else {
 ## Certificate Authentication
 
 Our .php file has a few error handlers in order to prevent unauthorized access to department databases. These include:
-1. The inputed information must not be empty. This also makes sure that the user cannot just type in ip-address.com/authenticate.php to access .php file.
-2. We limit the possible extension types that a inputed client certificate can have to .key and .pem.
+1. The inputted information must not be empty. This also makes sure that the user cannot just type in ip-address.com/authenticate.php to access .php file.
+2. We limit the possible extension types that a inputted client certificate can have to .key and .pem.
 3. Perhaps most importantly, we validate the user's client certificate with the intermediateCA.pem file of the department they selected in the dropdown menu of index.html. How do we do this? -> through the following code snippet: 
 
 ~~~~
@@ -212,7 +212,7 @@ $fileTmpPath = $_FILES['clientCert']['tmp_name'];
 ~~~~
 PHP has some built in openssl commands. For example openssl_x509_parse() takes in a certificate and returns certificate information (Like Org. Name) in an array. We will use openssl_x509_verify(); to validate the inputted client certificate with the key of the CA it was signed by. This function will return 1 if authentication succeeds. Which intermediate CA we use will be determined based on the department the user selects through the dropdown. 
 
-However openssl_x509_verify() requires strings to be passed in as parameters, so we first have to get the contents of the inputed client certificate as well as the intermediateCA.pem file (was stored in S3 bucket).
+However openssl_x509_verify() requires strings to be passed in as parameters, so we first have to get the contents of the inputted client certificate as well as the intermediateCA.pem file (was stored in S3 bucket).
 
 If the certificate is valid we will output the respective database (using mysql) for the employee’s department, else we return errors. We can also use openssl_x509_parse() to customize the outputted result as we can search the parsed array for our Employee's common name, which in our case we made it their first name.
 
