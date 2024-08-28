@@ -1,4 +1,4 @@
-# Welcome to the CloudSecuritySolution wiki!
+# Welcome to the Certificate-based Authentication Security Solution wiki!
 
 ## Table of Contents
 1. [Project Overview](https://github.com/StanleyChen6/CloudSecuritySolution/wiki/Project-Overview)
