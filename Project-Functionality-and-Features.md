@@ -249,6 +249,16 @@ And for each tablename in our $tables array, we will run a SELECT * FROM tablena
 <img width="1154" alt="engineerexampleinput" src="https://github.com/user-attachments/assets/de33bdc0-efa8-4554-8489-aab1407085ac">
 <img width="1155" alt="engineerexample output" src="https://github.com/user-attachments/assets/a0638879-0ca9-4877-a7be-ee1ac753ef9c">
 
+Here are more valid examples:
+
+Sales Employee:
+ 
+<img width="803" alt="Screenshot 2024-08-27 at 8 46 09 PM" src="https://github.com/user-attachments/assets/ac53b9d9-d69a-412b-91b3-4b25109a4ac7">
+<img width="1094" alt="Screenshot 2024-08-27 at 8 46 20 PM" src="https://github.com/user-attachments/assets/da91864f-974d-495d-9e8d-140fc72f2ba0">
+
+IT Employee:
+<img width="1162" alt="Screenshot 2024-08-27 at 8 47 04 PM" src="https://github.com/user-attachments/assets/085e412e-f501-43bf-a209-3107c1228776">
+
 2. However, if for example we were sales employee, and wished to enter the IT department. We would be rejected. The same logic follows for any users who use an invalid certificate. Error screen will tell user the certificate is invalid and give button to return them to index.html:
 <img width="932" alt="invalidcertinput" src="https://github.com/user-attachments/assets/ebb97990-5d54-453f-bfb8-e3becfdcae36">
 <img width="959" alt="invalidcertoutput" src="https://github.com/user-attachments/assets/a3340717-b493-4c3e-be01-40ea5a2d5343">
