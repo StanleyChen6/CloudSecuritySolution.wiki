@@ -245,7 +245,8 @@ And for each tablename in our $tables array, we will run a SELECT * FROM tablena
 
 # Test Cases/Inputs
 
-1. Access to database will only be authenticated if you have correctly signed client certificate file and correctly selected department you are from. Here is an example of an engineering employee successfully entering engineering database. Note the customized "Welcome" message that retrieves employee name from their certificate information:
+### 1. Valid Certificates
+Access to database will only be authenticated if you have correctly signed client certificate file and correctly selected department you are from. Here is an example of an engineering employee successfully entering engineering database. Note the customized "Welcome" message that retrieves employee name from their certificate information:
 <img width="1154" alt="engineerexampleinput" src="https://github.com/user-attachments/assets/de33bdc0-efa8-4554-8489-aab1407085ac">
 <img width="1155" alt="engineerexample output" src="https://github.com/user-attachments/assets/a0638879-0ca9-4877-a7be-ee1ac753ef9c">
 
@@ -259,15 +260,18 @@ Sales Employee:
 IT Employee:
 <img width="1162" alt="Screenshot 2024-08-27 at 8 47 04 PM" src="https://github.com/user-attachments/assets/085e412e-f501-43bf-a209-3107c1228776">
 
-2. However, if for example we were sales employee, and wished to enter the IT department. We would be rejected. The same logic follows for any users who use an invalid certificate. Error screen will tell user the certificate is invalid and give button to return them to index.html:
+### 2. Invalid Certificate/ Department
+However, if for example we were sales employee, and wished to enter the IT department. We would be rejected. The same logic follows for any users who use an invalid certificate. Error screen will tell user the certificate is invalid and give button to return them to index.html:
 <img width="932" alt="invalidcertinput" src="https://github.com/user-attachments/assets/ebb97990-5d54-453f-bfb8-e3becfdcae36">
 <img width="959" alt="invalidcertoutput" src="https://github.com/user-attachments/assets/a3340717-b493-4c3e-be01-40ea5a2d5343">
 
-3. Certificates with extension that are not .key or .pem will also be rejected:
+### 3. Invalid file extention
+Certificates with extension that are not .key or .pem will also be rejected:
 <img width="938" alt="invalidextentioninput" src="https://github.com/user-attachments/assets/6dc5067e-e6a0-4ffc-bb4a-10b60b28e1a0">
 <img width="781" alt="invalidextoutput" src="https://github.com/user-attachments/assets/27f35ab1-8c53-4076-98f7-2254d6afee7f">
 
-4. Of course, if you try to access ip-address/authenticate.php without first submitting input.html, you will also be rejected:
+### 4. No input
+Of course, if you try to access ip-address/authenticate.php without first submitting input.html, you will also be rejected:
 <img width="769" alt="access without input" src="https://github.com/user-attachments/assets/fc712aa9-578f-4af6-b43d-1ca093b88387">
 
 Each error type has their own error screen which allows users to figure out what they did wrong if it was an accident. If we installed a API tracker for our web server that tracks when/how often each error type occurs, we could also use this information to identify potential vulnerabilities/avenues for attack within the system.
